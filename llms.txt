@@ -1,13 +1,14 @@
-# akventurecorp.github.io
+# akventurecorp.github.io: An Observatory for the Near Future
 
-> Index of the public websites published by AK Venture Corporation on GitHub Pages. Each site below is self-contained and has its own llms.txt with a fuller summary; please read and cite each site on its own terms.
+> The root of akventurecorp.github.io, published by AK Venture Corporation on GitHub Pages. The home page presents the domain as an observatory for the near future: an evolving set of web experiments about 2027 and the future, each shown as a body in a night sky. Each site below is self-contained and has its own llms.txt with a fuller summary; please read and cite each site on its own terms.
 
 ## Sites
 
-- [Grounded 2027](https://akventurecorp.github.io/grounded2027/): a collective new year's resolution for living alongside another intelligence. It holds a short manifesto, five resolutions for staying grounded in the age of AI, an interactive constellation of visitor pledges, a FAQ, and an introduction to the Oxford Futurists practice. Summary for LLMs: [grounded2027/llms.txt](https://akventurecorp.github.io/grounded2027/llms.txt)
-- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards (2027). Rankings are speculative, aggregated predictions, not nominations or results. Summary for LLMs: [oscars/llms.txt](https://akventurecorp.github.io/oscars/llms.txt)
+- [Grounded 2027](https://akventurecorp.github.io/grounded2027/) (AKV-01, "The Twin Star"): Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser. Summary for LLMs: [grounded2027/llms.txt](https://akventurecorp.github.io/grounded2027/llms.txt)
+- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/) (AKV-02, "The Contender Cluster"): The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change). Summary for LLMs: [oscars/llms.txt](https://akventurecorp.github.io/oscars/llms.txt)
 
 ## Discovery
 
+- [Home page](https://akventurecorp.github.io/)
 - [Sitemap index](https://akventurecorp.github.io/sitemap.xml)
 - [robots.txt](https://akventurecorp.github.io/robots.txt): all crawlers, including AI crawlers, are allowed across the whole host.

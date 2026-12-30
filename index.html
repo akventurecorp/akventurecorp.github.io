@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>akventurecorp.github.io: an index of sites</title>
-<meta name="description" content="Index of the public sites published by AK Venture Corporation on GitHub Pages: Grounded 2027, a collective new year's resolution for living alongside AI, and The 2027 Race, an unofficial Oscars 2027 predictions guide.">
+<title>An Observatory for the Near Future · akventurecorp.github.io</title>
+<meta name="description" content="akventurecorp.github.io is an observatory for the near future: an evolving night sky of web experiments about 2027. Tune the telescope to find Grounded 2027, a resolution for living alongside AI, and The 2027 Race, an unofficial Oscars 2027 predictions guide.">
 <link rel="canonical" href="https://akventurecorp.github.io/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#05060e">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="akventurecorp.github.io">
+<meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://akventurecorp.github.io/">
-<meta property="og:title" content="akventurecorp.github.io: an index of sites">
-<meta property="og:description" content="Public sites published by AK Venture Corporation: Grounded 2027 and The 2027 Race.">
-<meta property="og:image" content="https://akventurecorp.github.io/grounded2027/og-image.png">
+<meta property="og:title" content="An Observatory for the Near Future">
+<meta property="og:description" content="A night sky of experiments about 2027. Each light is a website: tune the telescope to find them.">
+<meta property="og:image" content="https://akventurecorp.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A night sky with a twin star and a golden cluster, titled An observatory for the near future.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060e'/%3E%3Ccircle cx='25' cy='32' r='13' fill='none' stroke='%23ffb37a' stroke-width='4'/%3E%3Ccircle cx='39' cy='32' r='13' fill='none' stroke='%237fe3ff' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="twitter:title" content="An Observatory for the Near Future">
+<meta name="twitter:description" content="A night sky of experiments about 2027. Each light is a website: tune the telescope to find them.">
+<meta name="twitter:image" content="https://akventurecorp.github.io/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="sitemap" type="application/xml" href="https://akventurecorp.github.io/sitemap.xml">
 <link rel="alternate" type="text/plain" title="LLM summary" href="https://akventurecorp.github.io/llms.txt">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -25,95 +33,387 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5/index.css">
 <style>
 :root{--serif:"Fraunces Variable","Fraunces",Georgia,serif;--sans:"Inter Tight Variable","Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono Variable","JetBrains Mono",ui-monospace,monospace;
-  --ink:#f6f1ea;--muted:rgba(246,241,234,.66);--warm:#ffb37a;--cool:#7fe3ff;--gold:#ffd89a;--ease:cubic-bezier(.2,.7,.1,1)}
+  --night:#05060e;--ink:#f6f1ea;--muted:rgba(246,241,234,.7);--faint:rgba(255,255,255,.12);--warm:#ffb37a;--cool:#7fe3ff;--gold:#ffd89a;--rose:#ff8a8f;--ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(1.25rem,4vw,2.5rem)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100svh;font-family:var(--sans);font-size:1.0625rem;line-height:1.6;color:var(--ink);
-  background:radial-gradient(140% 520px at 50% calc(100% + 160px),#fbc27e 0%,#ef8f5c 22%,#8f3546 48%,#3b1a45 70%,transparent 100%),linear-gradient(#05060e 0%,#0a0d28 45%,#24163f 100%);
-  -webkit-font-smoothing:antialiased;display:flex;flex-direction:column}
+html{background:var(--night);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.62;color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
+img,svg,canvas{display:block}
 :focus-visible{outline:2px solid var(--cool);outline-offset:4px;border-radius:6px}
-.wrap{width:min(1100px,100%);margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.skip{position:fixed;left:1rem;top:-4rem;z-index:100;background:var(--ink);color:var(--night);padding:.6rem 1rem;border-radius:.5rem;font-weight:600}
+.skip:focus{top:1rem}
+.wrap{width:min(1180px,100%);margin:0 auto;padding:0 var(--pad)}
 .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
-header{padding:clamp(4rem,12vh,7.5rem) 0 clamp(2.5rem,6vh,4rem)}
-.brand{display:flex;align-items:center;gap:.8rem;color:var(--muted)}
-.brand svg{width:34px;height:22px}
-h1{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(2.6rem,1.4rem + 5vw,5.6rem);line-height:.98;letter-spacing:-.04em;margin:1.4rem 0 1.2rem;max-width:14ch}
-h1 em{font-style:italic;background:linear-gradient(100deg,var(--warm),#fff1e2 50%,var(--cool));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{color:var(--muted);max-width:52ch;margin:0}
-main{flex:1}
-.sites{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:clamp(1rem,2.5vw,1.75rem)}
-.site{position:relative;border-radius:22px;overflow:hidden;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(6px);transition:transform .5s var(--ease),border-color .3s}
-.site:hover{transform:translateY(-4px);border-color:rgba(255,216,154,.45)}
-.site img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#07070d;border-bottom:1px solid rgba(255,255,255,.08)}
-.site .body{padding:1.3rem 1.4rem 1.5rem}
-.site .path{color:var(--gold)}
-.site h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.55rem,1.2rem + 1vw,2rem);line-height:1.1;letter-spacing:-.02em;margin:.5rem 0 .55rem}
-.site h2 a{text-decoration:none}
-.site h2 a::after{content:"";position:absolute;inset:0}
-.site p{margin:0;color:var(--muted);font-size:.98rem}
-.site .go{display:inline-block;margin-top:1rem;color:var(--ink)}
-.files{margin:clamp(3rem,8vh,5rem) 0 0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;color:var(--muted)}
-.files a{text-underline-offset:.25em;text-decoration-color:rgba(255,255,255,.3)}
-footer{padding:clamp(3rem,8vh,5rem) 0 2rem;color:rgba(255,246,240,.82);text-shadow:0 1px 8px rgba(36,16,26,.35)}
-footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(255,246,240,.22);padding-top:1.2rem;font-size:.85rem}
-@media (prefers-reduced-motion:reduce){.site{transition:none}.site:hover{transform:none}}
+.eyebrow{display:flex;align-items:center;gap:.9rem;color:var(--muted);margin:0}
+.eyebrow::before{content:"";width:2.5rem;height:1px;flex:none;background:linear-gradient(90deg,var(--warm),var(--cool))}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.nav{position:fixed;inset:0 0 auto;z-index:20;padding:.85rem 0;background:rgba(5,6,14,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--muted)}
+.brand svg{width:30px;height:20px}
+.nav a.cta{text-decoration:none;border:1px solid var(--faint);border-radius:99px;padding:.55rem .95rem;color:var(--ink);background:rgba(5,6,14,.4);backdrop-filter:blur(6px)}
+.nav a.cta:hover{border-color:var(--gold)}
+.hero{min-height:100svh;display:grid;align-content:center;padding:7rem var(--pad) 5rem}
+h1{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(3rem,1.2rem + 7.4vw,8.4rem);line-height:.92;letter-spacing:-.045em;margin:1.4rem 0 1.6rem;max-width:11ch}
+h1 em,.h2 em{font-style:italic;background:linear-gradient(100deg,var(--warm),#fff1e2 48%,var(--cool));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.lede{font-size:clamp(1.1rem,1rem + .5vw,1.35rem);color:var(--muted);max-width:40ch;margin:0}
+.hero .go{display:inline-flex;align-items:center;gap:.8rem;margin-top:2.4rem;text-decoration:none;color:var(--ink);justify-self:start}
+.hero .go i{width:1px;height:2.6rem;background:linear-gradient(var(--gold),transparent);animation:drip 2.4s var(--ease) infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.sec{padding-top:clamp(5rem,14vh,9rem);padding-bottom:clamp(5rem,14vh,9rem)}
+.h2{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 120;font-size:clamp(2.3rem,1.4rem + 3.8vw,5rem);line-height:1;letter-spacing:-.035em;margin:1.1rem 0 1.4rem;max-width:17ch}
+.panel{background:rgba(5,6,14,.58);border:1px solid var(--faint);border-radius:24px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.how{list-style:none;margin:2.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.4rem)}
+.how li{padding:1.5rem 1.4rem 1.6rem}
+.how .n{color:var(--gold)}
+.how h3{font-family:var(--serif);font-weight:300;font-size:1.7rem;letter-spacing:-.02em;line-height:1.1;margin:.6rem 0 .5rem}
+.how p{margin:0;color:var(--muted);font-size:.98rem}
+.plain{margin:2rem 0 0;padding:1.3rem 1.4rem;max-width:68ch;color:rgba(246,241,234,.86)}
+.plain strong{display:block;font-family:var(--mono);font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem}
+.tuner{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin:2rem 0 0;padding:0}
+.tuner a{display:flex;align-items:center;gap:.7rem;text-decoration:none;padding:.65rem 1rem .65rem .8rem;border-radius:99px;border:1px solid var(--faint);background:rgba(5,6,14,.5);backdrop-filter:blur(6px);transition:border-color .3s,background .3s}
+.tuner a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,#fff);box-shadow:0 0 10px var(--c,#fff)}
+.tuner a:hover,.tuner a[aria-current="true"]{border-color:var(--c,var(--gold));background:rgba(255,255,255,.06)}
+.tuner .f{color:var(--muted)}
+.bodies{display:grid;gap:clamp(5rem,16vh,10rem);margin-top:clamp(4rem,12vh,7rem)}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;min-height:70vh;scroll-margin-top:5rem}
+.body:nth-child(even) .eyepiece{order:2}
+.eyepiece{position:relative;display:block;border-radius:22px;overflow:hidden;border:1px solid var(--faint);box-shadow:0 30px 80px -30px var(--c,#000),0 0 0 6px rgba(255,255,255,.02)}
+.eyepiece img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#07070d;transition:transform 1.2s var(--ease)}
+.body:hover .eyepiece img{transform:scale(1.025)}
+.eyepiece::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent 58%,rgba(5,6,14,.55) 100%)}
+.txt{padding:clamp(1.4rem,3vw,2.2rem)}
+.kicker{color:var(--c,var(--gold));margin:0}
+.body h3{margin:.8rem 0 0;font-weight:300}
+.body h3 .metaphor{display:block;font-family:var(--serif);font-variation-settings:"opsz" 120;font-size:clamp(2.2rem,1.4rem + 3vw,4.2rem);line-height:1;letter-spacing:-.035em}
+.body h3 .real{display:block;font-family:var(--sans);font-size:1rem;font-weight:500;color:var(--muted);margin-top:.7rem;letter-spacing:0}
+.body .line{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.2rem,1rem + .7vw,1.55rem);line-height:1.35;color:var(--c,var(--gold));margin:1.1rem 0 1rem}
+.body .intro{margin:0;color:rgba(246,241,234,.86)}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:1.2rem 0 0;padding:0}
+.tags li{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px dashed rgba(255,255,255,.2);border-radius:99px;padding:.3rem .65rem}
+.visit{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.6rem;font-weight:600;text-decoration:none;padding:.9rem 1.3rem;border-radius:14px;border:1px solid var(--c,var(--gold));background:rgba(255,255,255,.04);transition:gap .3s var(--ease),background .3s}
+.visit:hover{gap:1rem;background:rgba(255,255,255,.09)}
+.forming .panel{padding:clamp(1.6rem,4vw,3rem);text-align:center}
+.forming .h2{margin:1rem auto 1rem;max-width:16ch}
+.forming p{color:var(--muted);max-width:52ch;margin:0 auto}
+.files{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.6rem}
+.files a{color:var(--muted);text-underline-offset:.3em;text-decoration-color:rgba(255,255,255,.3)}
+footer{position:relative;overflow:hidden;padding:clamp(6rem,16vh,10rem) 0 2rem;background:radial-gradient(120% 100% at 50% 140%,#fbc27e 0%,#ef8f5c 22%,#8f3546 48%,rgba(59,26,69,.6) 70%,transparent 100%)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:1px solid rgba(255,246,240,.25);padding-top:1.2rem;color:rgba(255,246,240,.92);text-shadow:0 1px 8px rgba(36,16,26,.45)}
+.hud{position:fixed;left:var(--pad);bottom:1.1rem;z-index:15;display:flex;align-items:center;gap:.8rem;color:var(--muted);pointer-events:none;transition:opacity .4s;background:rgba(5,6,14,.55);padding:.45rem .8rem .45rem .5rem;border-radius:99px;backdrop-filter:blur(6px)}
+.hud .ret{width:22px;height:22px;border-radius:50%;border:1px solid var(--hc,var(--gold));position:relative;flex:none}
+.hud .ret::before,.hud .ret::after{content:"";position:absolute;background:var(--hc,var(--gold))}
+.hud .ret::before{left:50%;top:-3px;bottom:-3px;width:1px}.hud .ret::after{top:50%;left:-3px;right:-3px;height:1px}
+.hud b{color:var(--ink);font-weight:500}
+.hud.off{opacity:0}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media (max-width:900px){.body{grid-template-columns:1fr;min-height:0}.body:nth-child(even) .eyepiece{order:0}.how{grid-template-columns:1fr}}
+@media (max-width:700px){.hero{align-content:end;padding-bottom:4.5rem}}
+@media (max-width:560px){.nav .cta .long{display:none}.hud .coords{display:none}.tuner a{width:100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.hero .go i{animation:none}.eyepiece img{transition:none}}
 </style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.hud{display:none}</style></noscript>
+<!-- build:ld -->
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
-  {"@type": "WebSite", "@id": "https://akventurecorp.github.io/#website", "url": "https://akventurecorp.github.io/", "name": "akventurecorp.github.io",
-   "description": "Index of the public sites published by AK Venture Corporation on GitHub Pages.", "inLanguage": "en",
-   "publisher": {"@type": "Organization", "name": "AK Venture Corporation", "url": "https://github.com/akventurecorp"}},
-  {"@type": "ItemList", "@id": "https://akventurecorp.github.io/#sites", "name": "Sites at akventurecorp.github.io", "numberOfItems": 2, "itemListOrder": "https://schema.org/ItemListUnordered",
+  {
+   "@type": "WebSite",
+   "@id": "https://akventurecorp.github.io/#website",
+   "url": "https://akventurecorp.github.io/",
+   "name": "An Observatory for the Near Future",
+   "alternateName": "akventurecorp.github.io",
+   "inLanguage": "en",
+   "description": "An observatory for the near future: an evolving set of web experiments about 2027 and the future, each introduced as a body in a night sky.",
+   "publisher": {
+    "@type": "Organization",
+    "name": "AK Venture Corporation",
+    "url": "https://github.com/akventurecorp"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://akventurecorp.github.io/#webpage",
+   "url": "https://akventurecorp.github.io/",
+   "name": "An Observatory for the Near Future",
+   "isPartOf": {
+    "@id": "https://akventurecorp.github.io/#website"
+   },
+   "primaryImageOfPage": "https://akventurecorp.github.io/og-image.png",
+   "mainEntity": {
+    "@id": "https://akventurecorp.github.io/#sites"
+   },
+   "dateModified": "2026-12-30"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://akventurecorp.github.io/#sites",
+   "name": "Sites in the observatory",
+   "numberOfItems": 2,
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
    "itemListElement": [
-    {"@type": "ListItem", "position": 1, "url": "https://akventurecorp.github.io/grounded2027/", "name": "Grounded 2027",
-     "item": {"@type": "WebSite", "@id": "https://akventurecorp.github.io/grounded2027/#website", "url": "https://akventurecorp.github.io/grounded2027/", "name": "Grounded 2027",
-      "description": "A collective new year's resolution for living alongside another intelligence."}},
-    {"@type": "ListItem", "position": 2, "url": "https://akventurecorp.github.io/oscars/", "name": "The 2027 Race: Oscars 2027 Predictions",
-     "item": {"@type": "WebSite", "url": "https://akventurecorp.github.io/oscars/", "name": "The 2027 Race: Oscars 2027 Predictions",
-      "description": "An unofficial, fan-made guide to 150 films in the 2026–27 awards race, with speculative, aggregated predictions."}}
-   ]}
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "url": "https://akventurecorp.github.io/grounded2027/",
+     "name": "Grounded 2027",
+     "item": {
+      "@type": "WebSite",
+      "@id": "https://akventurecorp.github.io/grounded2027/#website",
+      "url": "https://akventurecorp.github.io/grounded2027/",
+      "name": "Grounded 2027",
+      "alternateName": "The Twin Star",
+      "description": "Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.",
+      "image": "https://akventurecorp.github.io/grounded2027/og-image.png"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "url": "https://akventurecorp.github.io/oscars/",
+     "name": "The 2027 Race: Oscars 2027 Predictions",
+     "item": {
+      "@type": "WebSite",
+      "@id": "https://akventurecorp.github.io/oscars/#website",
+      "url": "https://akventurecorp.github.io/oscars/",
+      "name": "The 2027 Race: Oscars 2027 Predictions",
+      "alternateName": "The Contender Cluster",
+      "description": "The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change).",
+      "image": "https://akventurecorp.github.io/oscars/og-image.png"
+     }
+    }
+   ]
+  }
  ]
 }
 </script>
+<!-- /build:ld -->
 </head>
 <body>
-<header>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="nav">
   <div class="wrap">
-    <p class="brand mono"><svg viewBox="0 0 30 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#ffb37a" stroke-width="1.6"/><circle cx="20" cy="10" r="7.5" fill="none" stroke="#7fe3ff" stroke-width="1.6"/></svg>akventurecorp.github.io</p>
-    <h1>An index of <em>sites.</em></h1>
-    <p class="lede">Public sites published by AK Venture Corporation on GitHub Pages. Each one stands on its own; this page simply points the way.</p>
+    <a class="brand mono" href="#top"><svg viewBox="0 0 30 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#ffb37a" stroke-width="1.6"/><circle cx="20" cy="10" r="7.5" fill="none" stroke="#7fe3ff" stroke-width="1.6"/></svg>akventurecorp.github.io</a>
+    <a class="cta mono" href="#telescope"><span class="long">Tune the </span>telescope</a>
   </div>
 </header>
-<main class="wrap">
-  <ul class="sites" aria-label="Sites">
-    <li class="site">
-      <img src="https://akventurecorp.github.io/grounded2027/og-image.png" alt="" width="1200" height="630" loading="lazy">
-      <div class="body">
-        <span class="path mono">/grounded2027/</span>
-        <h2><a href="https://akventurecorp.github.io/grounded2027/">Grounded 2027</a></h2>
-        <p>A collective new year's resolution for living alongside another intelligence: a manifesto, five resolutions, a constellation of pledges and a short FAQ.</p>
-        <span class="go mono" aria-hidden="true">Visit →</span>
-      </div>
-    </li>
-    <li class="site">
-      <img src="https://akventurecorp.github.io/oscars/og-image.png" alt="" width="1200" height="630" loading="lazy">
-      <div class="body">
-        <span class="path mono">/oscars/</span>
-        <h2><a href="https://akventurecorp.github.io/oscars/">The 2027 Race: Oscars 2027 Predictions</a></h2>
-        <p>An unofficial, fan-made guide to 150 films in the 2026–27 awards race. Rankings are speculative, aggregated predictions, not nominations.</p>
-        <span class="go mono" aria-hidden="true">Visit →</span>
-      </div>
-    </li>
-  </ul>
-  <nav class="files mono" aria-label="Machine-readable files">
-    <a href="robots.txt">robots.txt</a><a href="sitemap.xml">sitemap.xml</a><a href="llms.txt">llms.txt</a>
-  </nav>
+
+<main id="main">
+  <section class="hero wrap" id="top" aria-labelledby="title">
+    <p class="eyebrow mono reveal">Observatory log · 2026 → 2027</p>
+    <h1 id="title" class="reveal d1">An observatory for the <em>near future.</em></h1>
+    <p class="lede reveal d2" id="summary">A night sky of small experiments about 2027 and what comes after. Every light here is a website. Tune the telescope to find them.</p>
+    <a class="go mono reveal d3" href="#how"><i aria-hidden="true"></i>Begin observing</a>
+  </section>
+
+  <section class="sec wrap" id="how" aria-labelledby="how-title">
+    <p class="eyebrow mono reveal">How to read this sky</p>
+    <h2 class="h2 reveal d1" id="how-title">The domain is the sky. <em>Every light</em> is an experiment.</h2>
+    <ol class="how">
+      <li class="panel reveal"><span class="n mono">01 · The sky</span><h3>One night, many lights.</h3><p>akventurecorp.github.io is the sky: a single domain that holds an evolving set of experiments about 2027 and the near future.</p></li>
+      <li class="panel reveal d1"><span class="n mono">02 · The bodies</span><h3>Each one its own kind.</h3><p>Every sub-site is a celestial body with a character of its own: a binary star, a bright cluster, and others still condensing out of the dark.</p></li>
+      <li class="panel reveal d2"><span class="n mono">03 · The orbits</span><h3>Nothing stands still.</h3><p>Bodies drift, brighten and change as the experiments do. New ones appear when they are ready to be seen.</p></li>
+    </ol>
+    <p class="plain panel reveal"><strong>In plain terms</strong>akventurecorp.github.io is the home page for a small collection of independent websites published on GitHub Pages by AK Venture Corporation. Each site explores a different side of 2027: how we live alongside artificial intelligence, and the culture of the year ahead. This page introduces each one and links to it.</p>
+  </section>
+
+  <section class="sec wrap" id="telescope" aria-labelledby="tel-title">
+    <p class="eyebrow mono reveal">Tune the telescope</p>
+    <h2 class="h2 reveal d1" id="tel-title">Point the glass. <em>Find a light.</em></h2>
+    <p class="lede reveal d2">Choose a body, or simply keep scrolling: the telescope follows you across the sky.</p>
+    <ul class="tuner reveal d2" id="tuner" aria-label="Bodies in this sky"><!-- build:tuner -->
+<li><a href="#body-grounded2027" data-id="grounded2027" style="--c:#ffb37a"><span class="f mono">AKV-01</span><span>The Twin Star</span></a></li>
+<li><a href="#body-oscars" data-id="oscars" style="--c:#ffd89a"><span class="f mono">AKV-02</span><span>The Contender Cluster</span></a></li>
+<!-- /build:tuner --></ul>
+    <div class="bodies" id="bodies"><!-- build:bodies -->
+<article class="body reveal" id="body-grounded2027" data-id="grounded2027" style="--c:#ffb37a" aria-labelledby="grounded2027-title">
+  <a class="eyepiece" href="https://akventurecorp.github.io/grounded2027/" tabindex="-1" aria-hidden="true"><img src="https://akventurecorp.github.io/grounded2027/og-image.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+  <div class="txt panel">
+    <p class="kicker mono">AKV-01 · Binary star</p>
+    <h3 id="grounded2027-title"><span class="metaphor">The Twin Star</span><span class="real">Grounded 2027</span></h3>
+    <p class="line">Two lights in mutual orbit, human and machine, each bending the other's path.</p>
+    <p class="intro">Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.</p>
+    <ul class="tags" aria-label="Highlights"><li>Manifesto</li><li>Five resolutions</li><li>Interactive constellation</li></ul>
+    <a class="visit" href="https://akventurecorp.github.io/grounded2027/">Visit Grounded 2027 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="body reveal" id="body-oscars" data-id="oscars" style="--c:#ffd89a" aria-labelledby="oscars-title">
+  <a class="eyepiece" href="https://akventurecorp.github.io/oscars/" tabindex="-1" aria-hidden="true"><img src="https://akventurecorp.github.io/oscars/og-image.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+  <div class="txt panel">
+    <p class="kicker mono">AKV-02 · Open cluster</p>
+    <h3 id="oscars-title"><span class="metaphor">The Contender Cluster</span><span class="real">The 2027 Race: Oscars 2027 Predictions</span></h3>
+    <p class="line">A hundred and fifty points of light, all burning for one night in March.</p>
+    <p class="intro">The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change).</p>
+    <ul class="tags" aria-label="Highlights"><li>150 films</li><li>Race boards</li><li>Build your ballot</li></ul>
+    <a class="visit" href="https://akventurecorp.github.io/oscars/">Visit The 2027 Race: Oscars 2027 Predictions <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<!-- /build:bodies --></div>
+  </section>
+
+  <section class="sec wrap forming" id="forming" aria-labelledby="forming-title">
+    <div class="panel reveal">
+      <p class="mono" style="color:var(--gold);margin:0">Uncharted region</p>
+      <h2 class="h2" id="forming-title">More bodies are <em>still forming.</em></h2>
+      <p>The sky is not finished. When the next experiment about the near future is ready to be seen, it will appear here, with its own orbit.</p>
+      <nav class="files mono" aria-label="Machine-readable files"><a href="llms.txt">llms.txt</a><a href="sitemap.xml">sitemap.xml</a><a href="robots.txt">robots.txt</a></nav>
+    </div>
+  </section>
 </main>
+
 <footer>
-  <div class="wrap mono"><span>akventurecorp.github.io</span><span>Stay in touch with reality, and each other.</span></div>
+  <div class="wrap mono"><span>akventurecorp.github.io · an observatory for the near future</span><span>Stay in touch with reality, and each other.</span></div>
 </footer>
+
+<div class="hud mono off" id="hud" aria-hidden="true"><span class="ret"></span><span>Tuned to · <b id="hud-name">open sky</b></span><span class="coords" id="hud-coords"></span></div>
+
+<!-- One data array drives the tuner, the body cards, the sky canvas, the JSON-LD, llms.txt, sitemap.xml and robots.txt.
+     To add a sub-site: add an entry here, then run `node tools/build.mjs` to bake it into the HTML and the root files. -->
+<script type="application/json" id="sky-data">
+[
+ {"id":"grounded2027","catalog":"AKV-01","designation":"Binary star","kind":"binary","color":"#ffb37a","color2":"#7fe3ff","sky":{"x":0.45,"y":-0.4},
+  "metaphor":"The Twin Star","name":"Grounded 2027",
+  "line":"Two lights in mutual orbit, human and machine, each bending the other's path.",
+  "intro":"Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.",
+  "tags":["Manifesto","Five resolutions","Interactive constellation"],
+  "url":"https://akventurecorp.github.io/grounded2027/","image":"https://akventurecorp.github.io/grounded2027/og-image.png",
+  "sitemap":"https://akventurecorp.github.io/grounded2027/sitemap.xml","llms":"https://akventurecorp.github.io/grounded2027/llms.txt","repo":"https://github.com/akventurecorp/grounded2027"},
+ {"id":"oscars","catalog":"AKV-02","designation":"Open cluster","kind":"cluster","color":"#ffd89a","color2":"#fff3d6","sky":{"x":0.95,"y":0.3},
+  "metaphor":"The Contender Cluster","name":"The 2027 Race: Oscars 2027 Predictions",
+  "line":"A hundred and fifty points of light, all burning for one night in March.",
+  "intro":"The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change).",
+  "tags":["150 films","Race boards","Build your ballot"],
+  "url":"https://akventurecorp.github.io/oscars/","image":"https://akventurecorp.github.io/oscars/og-image.png",
+  "sitemap":"https://akventurecorp.github.io/oscars/sitemap.xml","llms":"https://akventurecorp.github.io/oscars/llms.txt","repo":"https://github.com/akventurecorp/oscars"}
+]
+</script>
+
+<template id="tuner-tpl"><li><a href="#body-{{id}}" data-id="{{id}}" style="--c:{{color}}"><span class="f mono">{{catalog}}</span><span>{{metaphor}}</span></a></li></template>
+<template id="body-tpl"><article class="body reveal" id="body-{{id}}" data-id="{{id}}" style="--c:{{color}}" aria-labelledby="{{id}}-title">
+  <a class="eyepiece" href="{{url}}" tabindex="-1" aria-hidden="true"><img src="{{image}}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+  <div class="txt panel">
+    <p class="kicker mono">{{catalog}} · {{designation}}</p>
+    <h3 id="{{id}}-title"><span class="metaphor">{{metaphor}}</span><span class="real">{{name}}</span></h3>
+    <p class="line">{{line}}</p>
+    <p class="intro">{{intro}}</p>
+    <ul class="tags" aria-label="Highlights">{{tags}}</ul>
+    <a class="visit" href="{{url}}">Visit {{name}} <span aria-hidden="true">→</span></a>
+  </div>
+</article></template>
+
+<script>
+(() => {
+  const SITES = JSON.parse(document.getElementById('sky-data').textContent);
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const fill = (tpl, s) => tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => k === 'tags' ? (s.tags || []).map(t => `<li>${esc(t)}</li>`).join('') : esc(s[k] ?? ''));
+
+  // Runtime fallback: render any data entry not yet baked into the HTML by tools/build.mjs
+  for (const s of SITES) if (!document.getElementById('body-' + s.id)) {
+    document.getElementById('tuner').insertAdjacentHTML('beforeend', fill(document.getElementById('tuner-tpl').innerHTML, s));
+    document.getElementById('bodies').insertAdjacentHTML('beforeend', fill(document.getElementById('body-tpl').innerHTML, s));
+  }
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => reduced ? el.classList.add('in') : io.observe(el));
+
+  // ---------- The sky ----------
+  const cv = document.getElementById('sky'), ctx = cv.getContext('2d');
+  let W = 0, H = 0, U = 1, dpr = 1, stars = [], raf = 0, running = true, active = null;
+  const t0 = performance.now(), cam = { x: 0, y: 0, z: 1 }, target = { x: 0, y: 0, z: 1 };
+  const rng = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const sprites = {};
+  function sprite(color) {
+    if (sprites[color]) return sprites[color];
+    const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+    const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, '#fff'); gr.addColorStop(.18, color); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return sprites[color] = c;
+  }
+  SITES.forEach((s, i) => { s.sky = s.sky || { x: Math.cos(i * 2.4) * .7, y: Math.sin(i * 2.4) * .5 }; const r = rng(97 + i * 131); s._pts = Array.from({ length: 150 }, (_, k) => { const a = r() * Math.PI * 2, d = Math.pow(r(), .7) * .17; return { x: Math.cos(a) * d, y: Math.sin(a) * d * .8, m: 1 - k / 150, p: r() * 6.28 }; }); });
+
+  function resize() {
+    dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; U = Math.min(W, H) * .5;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const r = rng(2027), n = Math.min(900, Math.round(W * H / 1700));
+    stars = Array.from({ length: n }, () => ({ x: (r() - .5) * 5, y: (r() - .5) * 5, d: .25 + r() * .75, s: r() * 1.3 + .2, p: r() * 6.28, h: r() }));
+  }
+  const toScreen = (x, y, depth = 1) => { const z = 1 + (cam.z - 1) * depth; return [W / 2 + (x - cam.x * depth) * U * z, H / 2 + (y - cam.y * depth) * U * z, z]; };
+  function nebula(x, y, r, c) { const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, c); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2); }
+  function draw(now) {
+    const t = reduced ? 2 : (now - t0) / 1000;
+    ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#05060e'; ctx.fillRect(0, 0, W, H);
+    ctx.globalCompositeOperation = 'lighter';
+    { const [x1, y1, z] = toScreen(-.9, -.3, .35); nebula(x1, y1, U * 1.6 * z, 'rgba(120,60,140,.10)'); const [x2, y2] = toScreen(.9, .4, .35); nebula(x2, y2, U * 1.5 * z, 'rgba(40,110,160,.09)'); const [x3, y3] = toScreen(0, 1.7, .2); nebula(x3, y3, U * 1.8, 'rgba(255,150,100,.07)'); }
+    for (const s of stars) {
+      const [x, y] = toScreen(s.x, s.y, s.d * .6); if (x < -4 || y < -4 || x > W + 4 || y > H + 4) continue;
+      const tw = .55 + .45 * Math.sin(t * (0.6 + s.h) + s.p);
+      ctx.fillStyle = s.h > .92 ? `rgba(255,200,150,${.7 * tw})` : s.h > .84 ? `rgba(160,230,255,${.7 * tw})` : `rgba(255,255,255,${.55 * tw * s.d})`;
+      ctx.fillRect(x, y, s.s, s.s);
+    }
+    for (const s of SITES) {
+      const [cx, cy, z] = toScreen(s.sky.x, s.sky.y), k = U * z, on = active === s, g = Math.max(.5, z * .7);
+      ctx.strokeStyle = on ? 'rgba(255,255,255,.16)' : 'rgba(255,255,255,.07)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.ellipse(cx, cy, k * .24, k * .1, -.35, 0, Math.PI * 2); ctx.stroke();
+      if (s.kind === 'binary') {
+        const a = t * .55;
+        for (let j = 60; j >= 0; j--) {
+          const aa = a - j * .09, off = j * .012 * k, fade = 1 - j / 61;
+          for (const [col, ph] of [[s.color, 0], [s.color2, Math.PI]]) {
+            const x = cx - off * .9 + Math.cos(aa + ph) * k * .075, y = cy + off * .35 + Math.sin(aa + ph) * k * .03, sz = j ? 5 * g * fade : 26 * g;
+            ctx.globalAlpha = j ? fade * .55 : 1; ctx.drawImage(sprite(col), x - sz / 2, y - sz / 2, sz, sz);
+          }
+        }
+      } else if (s.kind === 'cluster') {
+        for (const p of s._pts) {
+          const tw = .65 + .35 * Math.sin(t * 1.4 + p.p), sz = (3 + p.m * p.m * 22) * g * .85 * tw;
+          ctx.globalAlpha = .35 + .65 * p.m; ctx.drawImage(sprite(p.m > .97 ? '#ffffff' : p.m > .6 ? s.color : s.color2), cx + p.x * k - sz / 2, cy + p.y * k - sz / 2, sz, sz);
+        }
+      } else { const sz = 30 * g; ctx.drawImage(sprite(s.color || '#fff'), cx - sz / 2, cy - sz / 2, sz, sz); }
+      ctx.globalAlpha = 1;
+      if (cam.z < 1.4 && W > 560) {
+        ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = 'rgba(246,241,234,.55)'; ctx.font = '500 10px "JetBrains Mono Variable", ui-monospace, monospace';
+        ctx.fillText(`${s.catalog} · ${s.metaphor}`.toUpperCase(), cx + k * .2, cy - k * .12); ctx.globalCompositeOperation = 'lighter';
+      }
+    }
+    ctx.globalCompositeOperation = 'source-over';
+  }
+  function loop(now) { const e = .055; cam.x += (target.x - cam.x) * e; cam.y += (target.y - cam.y) * e; cam.z += (target.z - cam.z) * e; draw(now); if (running) raf = requestAnimationFrame(loop); }
+
+  // Tuning: the telescope follows whichever body is in view
+  const hud = document.getElementById('hud'), hudName = document.getElementById('hud-name'), hudCoords = document.getElementById('hud-coords');
+  function tune(s) {
+    active = s; const wide = W > 900;
+    // place the tuned body in open sky: above its eyepiece on wide screens, upper right on narrow ones
+    let dx = W * .22, dy = -H * .3;
+    if (s && wide) { const b = document.getElementById('body-' + s.id), ep = b && b.querySelector('.eyepiece');
+      if (ep) { const br = b.getBoundingClientRect(), er = ep.getBoundingClientRect(); dx = er.left + er.width / 2 - W / 2; dy = Math.max(-H / 2 + 110, -br.height / 2 + (er.top - br.top) - 80); } }
+    const Z = 2.4, home = W < 700 ? { x: .5, y: 1.1, z: 1 } : { x: 0, y: 0, z: 1 };
+    Object.assign(target, s ? { x: s.sky.x - dx / (U * Z), y: s.sky.y - dy / (U * Z), z: Z } : home);
+    if (reduced) { Object.assign(cam, target); draw(performance.now()); }
+    hud.classList.toggle('off', !s); hud.style.setProperty('--hc', s ? s.color : '');
+    if (s) { hudName.textContent = `${s.catalog} ${s.metaphor}`; const ra = ((s.sky.x + 1) * 12).toFixed(2).split('.'), dec = Math.round(-s.sky.y * 90); hudCoords.textContent = `RA ${ra[0].padStart(2, '0')}h ${ra[1]}m · DEC ${dec >= 0 ? '+' : ''}${dec}°`; }
+    document.querySelectorAll('.tuner a').forEach(a => a.setAttribute('aria-current', s && a.dataset.id === s.id ? 'true' : 'false'));
+  }
+  const vis = new Map();
+  const bio = new IntersectionObserver(es => {
+    es.forEach(e => vis.set(e.target.dataset.id, e.intersectionRatio));
+    let best = null, br = .2; for (const [id, r] of vis) if (r > br) { br = r; best = id; }
+    const s = SITES.find(x => x.id === best) || null; if (s !== active) tune(s);
+  }, { threshold: [0, .2, .4, .6, .8, 1] });
+  document.querySelectorAll('.body').forEach(b => bio.observe(b));
+  addEventListener('resize', () => { resize(); tune(active); if (reduced) draw(performance.now()); });
+  resize(); tune(null); Object.assign(cam, target);
+  if (reduced) draw(performance.now());
+  else {
+    raf = requestAnimationFrame(loop);
+    document.addEventListener('visibilitychange', () => { running = !document.hidden; cancelAnimationFrame(raf); if (running) raf = requestAnimationFrame(loop); });
+  }
+})();
+</script>
 </body>
 </html>
