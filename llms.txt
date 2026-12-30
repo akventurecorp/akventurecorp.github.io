@@ -11,5 +11,6 @@
 ## Discovery
 
 - [Home page](https://akventurecorp.github.io/)
+- [Full text for LLMs](https://akventurecorp.github.io/llms-full.txt): the whole home page, every site and the FAQ in one file
 - [Sitemap index](https://akventurecorp.github.io/sitemap.xml)
 - [robots.txt](https://akventurecorp.github.io/robots.txt): all crawlers, including AI crawlers, are allowed across the whole host.

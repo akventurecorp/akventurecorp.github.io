@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>An Observatory for the Near Future · akventurecorp.github.io</title>
-<meta name="description" content="akventurecorp.github.io is an observatory for the near future: an evolving night sky of web experiments about 2027. Tune the telescope to find Grounded 2027, a resolution for living alongside AI, and The 2027 Race, an unofficial Oscars 2027 predictions guide.">
+<meta name="description" content="An observatory for the near future: a night sky of web experiments about 2027, from living alongside AI to humanoid robots and the Oscars race.">
 <link rel="canonical" href="https://akventurecorp.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#05060e">
@@ -23,9 +23,12 @@
 <meta name="twitter:title" content="An Observatory for the Near Future">
 <meta name="twitter:description" content="A night sky of experiments about 2027. Each light is a website: tune the telescope to find them.">
 <meta name="twitter:image" content="https://akventurecorp.github.io/og-image.png">
+<meta name="twitter:image:alt" content="A night sky with a twin star and a golden cluster, titled An observatory for the near future.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="sitemap" type="application/xml" href="https://akventurecorp.github.io/sitemap.xml">
 <link rel="alternate" type="text/plain" title="LLM summary" href="https://akventurecorp.github.io/llms.txt">
+<link rel="alternate" type="text/plain" title="LLM full text" href="https://akventurecorp.github.io/llms-full.txt">
+<link rel="apple-touch-icon" href="https://akventurecorp.github.io/logo.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/full.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/full-italic.css">
@@ -100,6 +103,20 @@ h1 em,.h2 em{font-style:italic;background:linear-gradient(100deg,var(--warm),#ff
 .files a{color:var(--muted);text-underline-offset:.3em;text-decoration-color:rgba(255,255,255,.3)}
 footer{position:relative;overflow:hidden;padding:clamp(6rem,16vh,10rem) 0 2rem;background:radial-gradient(120% 100% at 50% 140%,#fbc27e 0%,#ef8f5c 22%,#8f3546 48%,rgba(59,26,69,.6) 70%,transparent 100%)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:linear-gradient(rgba(255,246,240,.25),rgba(255,246,240,.25)) var(--pad) 0/calc(100% - 2 * var(--pad)) 1px no-repeat;padding-top:1.2rem;color:rgba(255,246,240,.92);text-shadow:0 1px 8px rgba(36,16,26,.45)}
+.faq{display:grid;gap:.8rem;margin-top:2.4rem;max-width:62rem}
+.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:1.2rem 1.4rem;font-family:var(--serif);font-weight:300;font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);line-height:1.2}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary h3{margin:0;font:inherit;color:inherit}
+.qa summary::after{content:"+";font-family:var(--mono);color:var(--gold);flex:none;transition:transform .3s var(--ease)}
+.qa[open] summary::after{transform:rotate(45deg)}
+.qa p{overflow-wrap:anywhere;margin:0;padding:0 1.4rem 1.3rem;color:rgba(246,241,234,.86);max-width:68ch}
+.qa a{color:var(--gold)}
+footer .wrap.more{display:block;margin-bottom:2.4rem;padding-top:1.6rem}
+.more h2{margin:0 0 1rem;font-weight:400;color:rgba(255,246,240,.92)}
+.more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:.6rem}
+.more a{display:block;text-decoration:none;padding:.9rem 1rem;border-radius:14px;border:1px solid rgba(255,246,240,.22);background:rgba(5,6,14,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:rgba(255,246,240,.95);transition:border-color .3s,background .3s}
+.more a:hover{border-color:var(--gold);background:rgba(5,6,14,.9)}
+.more a span{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,246,240,.75)}
 .hud{position:fixed;left:var(--pad);bottom:1.1rem;z-index:15;display:flex;align-items:center;gap:.8rem;color:var(--muted);pointer-events:none;transition:opacity .4s;background:rgba(5,6,14,.55);padding:.45rem .8rem .45rem .5rem;border-radius:99px;backdrop-filter:blur(6px)}
 .hud .ret{width:22px;height:22px;border-radius:50%;border:1px solid var(--hc,var(--gold));position:relative;flex:none}
 .hud .ret::before,.hud .ret::after{content:"";position:absolute;background:var(--hc,var(--gold))}
@@ -129,10 +146,23 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
    "inLanguage": "en",
    "description": "An observatory for the near future: an evolving set of web experiments about 2027 and the future, each introduced as a body in a night sky.",
    "publisher": {
-    "@type": "Organization",
-    "name": "AK Venture Corporation",
-    "url": "https://github.com/akventurecorp"
+    "@id": "https://akventurecorp.github.io/#organization"
    }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://akventurecorp.github.io/#organization",
+   "name": "AK Venture Corporation",
+   "url": "https://akventurecorp.github.io/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://akventurecorp.github.io/logo.png",
+    "width": 512,
+    "height": 512
+   },
+   "sameAs": [
+    "https://github.com/akventurecorp"
+   ]
   },
   {
    "@type": "WebPage",
@@ -142,11 +172,89 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
    "isPartOf": {
     "@id": "https://akventurecorp.github.io/#website"
    },
-   "primaryImageOfPage": "https://akventurecorp.github.io/og-image.png",
+   "inLanguage": "en",
+   "description": "An observatory for the near future: a night sky of web experiments about 2027, from living alongside AI to humanoid robots and the Oscars race.",
+   "about": {
+    "@id": "https://akventurecorp.github.io/#organization"
+   },
+   "publisher": {
+    "@id": "https://akventurecorp.github.io/#organization"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://akventurecorp.github.io/og-image.png",
+    "width": 1200,
+    "height": 630
+   },
    "mainEntity": {
     "@id": "https://akventurecorp.github.io/#sites"
    },
-   "dateModified": "2026-12-30"
+   "breadcrumb": {
+    "@id": "https://akventurecorp.github.io/#breadcrumb"
+   },
+   "dateModified": "2026-12-30",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "#summary",
+     "#plain",
+     "#faq-list"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://akventurecorp.github.io/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Observatory",
+     "item": "https://akventurecorp.github.io/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://akventurecorp.github.io/#faq",
+   "url": "https://akventurecorp.github.io/#faq",
+   "isPartOf": {
+    "@id": "https://akventurecorp.github.io/#webpage"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is akventurecorp.github.io?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is an observatory for the near future: the home page of a small, evolving collection of independent websites about 2027 and what comes after, published on GitHub Pages by AK Venture Corporation. Each site is shown as a body in a night sky, with a plain description and a link."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What sites are in the observatory?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There are 3 sites so far: Grounded 2027 (https://akventurecorp.github.io/grounded2027/), a collective new year's resolution for living alongside artificial intelligence, with a manifesto, five resolutions and a constellation of visitor pledges; The 2027 Race: Oscars 2027 Predictions (https://akventurecorp.github.io/oscars/), an unofficial, fan-made guide to 150 films in the race for the 99th Academy Awards, with speculative, aggregated predictions; Humanoids 2027 (https://akventurecorp.github.io/humanoids/), a cited field guide to 17 real humanoid robots, drawn to scale, with a clearly labelled speculative look at their future. More are still forming."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is it for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Anyone curious about how the near future is taking shape: people thinking about life alongside artificial intelligence and robots, film fans following the awards race, and readers who want a calm, grounded view of 2027. Every site is free to read and needs no account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I suggest a site or report a problem?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open an issue on the public GitHub repository for this home page, github.com/akventurecorp/akventurecorp.github.io, and describe the idea or the problem. New bodies are added to the sky when they are ready to be seen."
+     }
+    }
+   ]
   },
   {
    "@type": "ItemList",
@@ -167,7 +275,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
       "name": "Grounded 2027",
       "alternateName": "The Twin Star",
       "description": "Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.",
-      "image": "https://akventurecorp.github.io/grounded2027/og-image.png"
+      "image": "https://akventurecorp.github.io/grounded2027/og-image.png",
+      "publisher": {
+       "@id": "https://akventurecorp.github.io/#organization"
+      }
      }
     },
     {
@@ -182,7 +293,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
       "name": "The 2027 Race: Oscars 2027 Predictions",
       "alternateName": "The Contender Cluster",
       "description": "The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change).",
-      "image": "https://akventurecorp.github.io/oscars/og-image.png"
+      "image": "https://akventurecorp.github.io/oscars/og-image.png",
+      "publisher": {
+       "@id": "https://akventurecorp.github.io/#organization"
+      }
      }
     },
     {
@@ -197,7 +311,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
       "name": "Humanoids 2027",
       "alternateName": "The Mechanical Constellation",
       "description": "Humanoids 2027 is a field guide to 17 real humanoid robots, from 1X NEO and Tesla Optimus to Unitree G1 and Galbot G1. Each robot is an original, animated drawing to scale, with its maker, country, height, weight, purpose and status cited to public sources, and \"not disclosed\" where a maker has not published a spec. After dusk the site turns to a clearly labelled, speculative look at humanoids in homes, work and cities from 2027 to 2035, read alongside Grounded 2027.",
-      "image": "https://akventurecorp.github.io/humanoids/og-image.png"
+      "image": "https://akventurecorp.github.io/humanoids/og-image.png",
+      "publisher": {
+       "@id": "https://akventurecorp.github.io/#organization"
+      }
      }
     }
    ]
@@ -231,10 +348,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
     <h2 class="h2 reveal d1" id="how-title">The domain is the sky. <em>Every light</em> is an experiment.</h2>
     <ol class="how">
       <li class="panel reveal"><span class="n mono">01 · The sky</span><h3>One night, many lights.</h3><p>akventurecorp.github.io is the sky: a single domain that holds an evolving set of experiments about 2027 and the near future.</p></li>
-      <li class="panel reveal d1"><span class="n mono">02 · The bodies</span><h3>Each one its own kind.</h3><p>Every sub-site is a celestial body with a character of its own: a binary star, a bright cluster, and others still condensing out of the dark.</p></li>
+      <li class="panel reveal d1"><span class="n mono">02 · The bodies</span><h3>Each one its own kind.</h3><p>Every sub-site is a celestial body with a character of its own: a binary star, a bright cluster, a constellation, and others still condensing out of the dark.</p></li>
       <li class="panel reveal d2"><span class="n mono">03 · The orbits</span><h3>Nothing stands still.</h3><p>Bodies drift, brighten and change as the experiments do. New ones appear when they are ready to be seen.</p></li>
     </ol>
-    <p class="plain panel reveal"><strong>In plain terms</strong>akventurecorp.github.io is the home page for a small collection of independent websites published on GitHub Pages by AK Venture Corporation. Each site explores a different side of 2027: how we live alongside artificial intelligence, and the culture of the year ahead. This page introduces each one and links to it.</p>
+    <p class="plain panel reveal" id="plain"><strong>In plain terms</strong>akventurecorp.github.io is the home page for a small collection of independent websites published on GitHub Pages by AK Venture Corporation. Each site explores a different side of 2027: how we live alongside artificial intelligence, the humanoid robots arriving in homes and workplaces, and the culture of the year ahead. This page introduces each one and links to it.</p>
   </section>
 
   <section class="sec wrap" id="telescope" aria-labelledby="tel-title">
@@ -283,6 +400,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
 <!-- /build:bodies --></div>
   </section>
 
+  <section class="sec wrap" id="faq" aria-labelledby="faq-title">
+    <p class="eyebrow mono reveal">Questions from visitors</p>
+    <h2 class="h2 reveal d1" id="faq-title">Before you <em>look up.</em></h2>
+    <div class="faq" id="faq-list"><!-- build:faq -->
+<details class="qa panel reveal" open><summary><h3>What is akventurecorp.github.io?</h3></summary><p>It is an observatory for the near future: the home page of a small, evolving collection of independent websites about 2027 and what comes after, published on GitHub Pages by AK Venture Corporation. Each site is shown as a body in a night sky, with a plain description and a link.</p></details>
+<details class="qa panel reveal"><summary><h3>What sites are in the observatory?</h3></summary><p>There are 3 sites so far: Grounded 2027 (<a href="https://akventurecorp.github.io/grounded2027/">https://akventurecorp.github.io/grounded2027/</a>), a collective new year's resolution for living alongside artificial intelligence, with a manifesto, five resolutions and a constellation of visitor pledges; The 2027 Race: Oscars 2027 Predictions (<a href="https://akventurecorp.github.io/oscars/">https://akventurecorp.github.io/oscars/</a>), an unofficial, fan-made guide to 150 films in the race for the 99th Academy Awards, with speculative, aggregated predictions; Humanoids 2027 (<a href="https://akventurecorp.github.io/humanoids/">https://akventurecorp.github.io/humanoids/</a>), a cited field guide to 17 real humanoid robots, drawn to scale, with a clearly labelled speculative look at their future. More are still forming.</p></details>
+<details class="qa panel reveal"><summary><h3>Who is it for?</h3></summary><p>Anyone curious about how the near future is taking shape: people thinking about life alongside artificial intelligence and robots, film fans following the awards race, and readers who want a calm, grounded view of 2027. Every site is free to read and needs no account.</p></details>
+<details class="qa panel reveal"><summary><h3>How can I suggest a site or report a problem?</h3></summary><p>Open an issue on the public GitHub repository for this home page, <a href="https://github.com/akventurecorp/akventurecorp.github.io/issues">github.com/akventurecorp/akventurecorp.github.io</a>, and describe the idea or the problem. New bodies are added to the sky when they are ready to be seen.</p></details>
+<!-- /build:faq --></div>
+  </section>
+
   <section class="sec wrap forming" id="forming" aria-labelledby="forming-title">
     <div class="panel reveal">
       <p class="mono" style="color:var(--gold);margin:0 auto">Uncharted region</p>
@@ -294,6 +422,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
 </main>
 
 <footer>
+  <nav class="wrap more" aria-labelledby="more-title"><h2 class="mono" id="more-title">More from the observatory</h2><ul><!-- build:more --><li><a href="https://akventurecorp.github.io/grounded2027/"><span>AKV-01 · The Twin Star</span>Grounded 2027</a></li><li><a href="https://akventurecorp.github.io/oscars/"><span>AKV-02 · The Contender Cluster</span>The 2027 Race: Oscars 2027 Predictions</a></li><li><a href="https://akventurecorp.github.io/humanoids/"><span>AKV-03 · The Mechanical Constellation</span>Humanoids 2027</a></li><!-- /build:more --></ul></nav>
   <div class="wrap mono"><span>akventurecorp.github.io · an observatory for the near future</span><span>Stay in touch with reality, and each other.</span></div>
 </footer>
 
@@ -301,23 +430,32 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
 
 <!-- One data array drives the tuner, the body cards, the sky canvas, the JSON-LD, llms.txt, sitemap.xml and robots.txt.
      To add a sub-site: add an entry here, then run `node tools/build.mjs` to bake it into the HTML and the root files. -->
+<!-- Visible FAQ and FAQPage JSON-LD. {{sites}} expands to the current list of sites. -->
+<script type="application/json" id="faq-data">
+[
+ {"q":"What is akventurecorp.github.io?","a":"It is an observatory for the near future: the home page of a small, evolving collection of independent websites about 2027 and what comes after, published on GitHub Pages by AK Venture Corporation. Each site is shown as a body in a night sky, with a plain description and a link."},
+ {"q":"What sites are in the observatory?","a":"{{sites}}"},
+ {"q":"Who is it for?","a":"Anyone curious about how the near future is taking shape: people thinking about life alongside artificial intelligence and robots, film fans following the awards race, and readers who want a calm, grounded view of 2027. Every site is free to read and needs no account."},
+ {"q":"How can I suggest a site or report a problem?","a":"Open an issue on the public GitHub repository for this home page, github.com/akventurecorp/akventurecorp.github.io, and describe the idea or the problem. New bodies are added to the sky when they are ready to be seen."}
+]
+</script>
 <script type="application/json" id="sky-data">
 [
- {"id":"grounded2027","catalog":"AKV-01","designation":"Binary star","kind":"binary","color":"#ffb37a","color2":"#7fe3ff","sky":{"x":0.45,"y":-0.4},
+ {"id":"grounded2027","short":"a collective new year's resolution for living alongside artificial intelligence, with a manifesto, five resolutions and a constellation of visitor pledges","catalog":"AKV-01","designation":"Binary star","kind":"binary","color":"#ffb37a","color2":"#7fe3ff","sky":{"x":0.45,"y":-0.4},
   "metaphor":"The Twin Star","name":"Grounded 2027",
   "line":"Two lights in mutual orbit, human and machine, each bending the other's path.",
   "intro":"Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.",
   "tags":["Manifesto","Five resolutions","Interactive constellation"],
   "url":"https://akventurecorp.github.io/grounded2027/","image":"https://akventurecorp.github.io/grounded2027/og-image.png",
   "sitemap":"https://akventurecorp.github.io/grounded2027/sitemap.xml","llms":"https://akventurecorp.github.io/grounded2027/llms.txt","repo":"https://github.com/akventurecorp/grounded2027"},
- {"id":"oscars","catalog":"AKV-02","designation":"Open cluster","kind":"cluster","color":"#ffd89a","color2":"#fff3d6","sky":{"x":0.95,"y":0.3},
+ {"id":"oscars","short":"an unofficial, fan-made guide to 150 films in the race for the 99th Academy Awards, with speculative, aggregated predictions","catalog":"AKV-02","designation":"Open cluster","kind":"cluster","color":"#ffd89a","color2":"#fff3d6","sky":{"x":0.95,"y":0.3},
   "metaphor":"The Contender Cluster","name":"The 2027 Race: Oscars 2027 Predictions",
   "line":"A hundred and fifty points of light, all burning for one night in March.",
   "intro":"The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change).",
   "tags":["150 films","Race boards","Build your ballot"],
   "url":"https://akventurecorp.github.io/oscars/","image":"https://akventurecorp.github.io/oscars/og-image.png",
   "sitemap":"https://akventurecorp.github.io/oscars/sitemap.xml","llms":"https://akventurecorp.github.io/oscars/llms.txt","repo":"https://github.com/akventurecorp/oscars"},
- {"id":"humanoids","catalog":"AKV-03","designation":"Constellation (17 stars)","kind":"constellation","color":"#9fe4ff","color2":"#ffcf9a","sky":{"x":0.3,"y":0.78},
+ {"id":"humanoids","short":"a cited field guide to 17 real humanoid robots, drawn to scale, with a clearly labelled speculative look at their future","catalog":"AKV-03","designation":"Constellation (17 stars)","kind":"constellation","color":"#9fe4ff","color2":"#ffcf9a","sky":{"x":0.3,"y":0.78},
   "metaphor":"The Mechanical Constellation","name":"Humanoids 2027",
   "line":"Seventeen stars that join into a figure, which lifts one hand and waves.",
   "intro":"Humanoids 2027 is a field guide to 17 real humanoid robots, from 1X NEO and Tesla Optimus to Unitree G1 and Galbot G1. Each robot is an original, animated drawing to scale, with its maker, country, height, weight, purpose and status cited to public sources, and \"not disclosed\" where a maker has not published a spec. After dusk the site turns to a clearly labelled, speculative look at humanoids in homes, work and cities from 2027 to 2035, read alongside Grounded 2027.",
@@ -327,8 +465,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
 ]
 </script>
 
-<template id="tuner-tpl"><li><a href="#body-{{id}}" data-id="{{id}}" style="--c:{{color}}"><span class="f mono">{{catalog}}</span><span>{{metaphor}}</span></a></li></template>
-<template id="body-tpl"><article class="body reveal" id="body-{{id}}" data-id="{{id}}" style="--c:{{color}}" aria-labelledby="{{id}}-title">
+<script type="text/template" id="tuner-tpl"><li><a href="#body-{{id}}" data-id="{{id}}" style="--c:{{color}}"><span class="f mono">{{catalog}}</span><span>{{metaphor}}</span></a></li></script>
+<script type="text/template" id="body-tpl"><article class="body reveal" id="body-{{id}}" data-id="{{id}}" style="--c:{{color}}" aria-labelledby="{{id}}-title">
   <a class="eyepiece" href="{{url}}" tabindex="-1" aria-hidden="true"><img src="{{image}}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <div class="txt panel">
     <p class="kicker mono">{{catalog}} · {{designation}}</p>
@@ -338,7 +476,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
     <ul class="tags" aria-label="Highlights">{{tags}}</ul>
     <a class="visit" href="{{url}}">Visit {{name}} <span aria-hidden="true">→</span></a>
   </div>
-</article></template>
+</article></script>
 
 <script>
 (() => {
@@ -349,8 +487,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
 
   // Runtime fallback: render any data entry not yet baked into the HTML by tools/build.mjs
   for (const s of SITES) if (!document.getElementById('body-' + s.id)) {
-    document.getElementById('tuner').insertAdjacentHTML('beforeend', fill(document.getElementById('tuner-tpl').innerHTML, s));
-    document.getElementById('bodies').insertAdjacentHTML('beforeend', fill(document.getElementById('body-tpl').innerHTML, s));
+    document.getElementById('tuner').insertAdjacentHTML('beforeend', fill(document.getElementById('tuner-tpl').textContent, s));
+    document.getElementById('bodies').insertAdjacentHTML('beforeend', fill(document.getElementById('body-tpl').textContent, s));
   }
 
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });

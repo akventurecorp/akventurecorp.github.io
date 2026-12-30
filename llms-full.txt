@@ -1,0 +1,68 @@
+# akventurecorp.github.io: An Observatory for the Near Future (full text)
+
+> A night sky of small experiments about 2027 and what comes after. Every light here is a website. Tune the telescope to find them.
+
+Publisher: AK Venture Corporation (https://akventurecorp.github.io/). Updated 2026-12-30. Short index: https://akventurecorp.github.io/llms.txt
+
+## In plain terms
+
+akventurecorp.github.io is the home page for a small collection of independent websites published on GitHub Pages by AK Venture Corporation. Each site explores a different side of 2027: how we live alongside artificial intelligence, the humanoid robots arriving in homes and workplaces, and the culture of the year ahead. This page introduces each one and links to it.
+
+## How to read the sky
+
+- 01 · The sky: One night, many lights. akventurecorp.github.io is the sky: a single domain that holds an evolving set of experiments about 2027 and the near future.
+- 02 · The bodies: Each one its own kind. Every sub-site is a celestial body with a character of its own: a binary star, a bright cluster, a constellation, and others still condensing out of the dark.
+- 03 · The orbits: Nothing stands still. Bodies drift, brighten and change as the experiments do. New ones appear when they are ready to be seen.
+
+## Sites
+
+### AKV-01 The Twin Star: Grounded 2027
+
+- URL: https://akventurecorp.github.io/grounded2027/
+- Designation: Binary star
+- Image: Two lights in mutual orbit, human and machine, each bending the other's path.
+- Topics: Manifesto, Five resolutions, Interactive constellation
+- Summary for LLMs: https://akventurecorp.github.io/grounded2027/llms.txt
+- Source: https://github.com/akventurecorp/grounded2027
+
+Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.
+
+### AKV-02 The Contender Cluster: The 2027 Race: Oscars 2027 Predictions
+
+- URL: https://akventurecorp.github.io/oscars/
+- Designation: Open cluster
+- Image: A hundred and fifty points of light, all burning for one night in March.
+- Topics: 150 films, Race boards, Build your ballot
+- Summary for LLMs: https://akventurecorp.github.io/oscars/llms.txt
+- Source: https://github.com/akventurecorp/oscars
+
+The 2027 Race is an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards. It ranks the contenders by aggregated predictions, with category-by-category race boards, a searchable list of every film, a FAQ and a build-your-ballot picker. The rankings are speculative predictions, not nominations or results; nominations are due on 21 January 2027 and the ceremony on 14 March 2027 (dates subject to change).
+
+### AKV-03 The Mechanical Constellation: Humanoids 2027
+
+- URL: https://akventurecorp.github.io/humanoids/
+- Designation: Constellation (17 stars)
+- Image: Seventeen stars that join into a figure, which lifts one hand and waves.
+- Topics: 17 robots, Drawn to scale, Speculative futures
+- Summary for LLMs: https://akventurecorp.github.io/humanoids/llms.txt
+- Source: https://github.com/akventurecorp/humanoids
+
+Humanoids 2027 is a field guide to 17 real humanoid robots, from 1X NEO and Tesla Optimus to Unitree G1 and Galbot G1. Each robot is an original, animated drawing to scale, with its maker, country, height, weight, purpose and status cited to public sources, and "not disclosed" where a maker has not published a spec. After dusk the site turns to a clearly labelled, speculative look at humanoids in homes, work and cities from 2027 to 2035, read alongside Grounded 2027.
+
+## Questions from visitors
+
+### What is akventurecorp.github.io?
+
+It is an observatory for the near future: the home page of a small, evolving collection of independent websites about 2027 and what comes after, published on GitHub Pages by AK Venture Corporation. Each site is shown as a body in a night sky, with a plain description and a link.
+
+### What sites are in the observatory?
+
+There are 3 sites so far: Grounded 2027 (https://akventurecorp.github.io/grounded2027/), a collective new year's resolution for living alongside artificial intelligence, with a manifesto, five resolutions and a constellation of visitor pledges; The 2027 Race: Oscars 2027 Predictions (https://akventurecorp.github.io/oscars/), an unofficial, fan-made guide to 150 films in the race for the 99th Academy Awards, with speculative, aggregated predictions; Humanoids 2027 (https://akventurecorp.github.io/humanoids/), a cited field guide to 17 real humanoid robots, drawn to scale, with a clearly labelled speculative look at their future. More are still forming.
+
+### Who is it for?
+
+Anyone curious about how the near future is taking shape: people thinking about life alongside artificial intelligence and robots, film fans following the awards race, and readers who want a calm, grounded view of 2027. Every site is free to read and needs no account.
+
+### How can I suggest a site or report a problem?
+
+Open an issue on the public GitHub repository for this home page, github.com/akventurecorp/akventurecorp.github.io, and describe the idea or the problem. New bodies are added to the sky when they are ready to be seen.

@@ -9,12 +9,22 @@ Crawlers only read `robots.txt` (and look for `llms.txt` and `sitemap.xml`) at t
 | File | Purpose |
 | --- | --- |
 | `index.html` | The observatory home page. The `<script id="sky-data">` array is the single list of sub-sites. |
-| `tools/build.mjs` | Bakes the sky-data array into the page's static HTML and JSON-LD (`WebSite`, `WebPage`, `ItemList`), and regenerates `llms.txt`, `sitemap.xml` and the sitemap lines of `robots.txt`. |
+| `tools/build.mjs` | Bakes the sky-data and faq-data arrays into the page's static HTML (sites, FAQ, footer "More from the observatory") and JSON-LD (`Organization`, `WebSite`, `WebPage` with `speakable`, `BreadcrumbList`, `ItemList`, `FAQPage`), and regenerates `llms.txt`, `llms-full.txt`, `sitemap-root.xml`, `sitemap.xml` and the sitemap lines of `robots.txt`. |
 | `robots.txt` | Allows all crawlers, with explicit groups for AI crawlers, and lists every sitemap. |
 | `sitemap.xml` | Sitemap index pointing to `sitemap-root.xml` and each project site's `sitemap.xml`. |
 | `sitemap-root.xml` | URLs of the root site itself. |
-| `llms.txt` | Root index for LLMs, linking to each site's own `llms.txt`. |
-| `og-image.png`, `favicon.svg` | Social preview image and icon for the root page. |
+| `llms.txt`, `llms-full.txt` | Root index for LLMs, linking to each site's own `llms.txt`, and the full text of the home page. |
+| `og-image.png`, `favicon.svg`, `logo.png` | Social preview image, icon, and the 512×512 publisher logo. |
+
+## Shared publisher identity
+
+Every site in the observatory declares the same publisher in its JSON-LD, so search engines and AI assistants see one family of sites:
+
+```json
+{"@type": "Organization", "@id": "https://akventurecorp.github.io/#organization", "name": "AK Venture Corporation", "url": "https://akventurecorp.github.io/"}
+```
+
+Each site also has a `BreadcrumbList` (Observatory → site) and a footer "More from the observatory" linking the other sites.
 
 ## Sites (bodies in the sky)
 
@@ -24,7 +34,8 @@ Crawlers only read `robots.txt` (and look for `llms.txt` and `sitemap.xml`) at t
 
 ## Adding a new sub-site
 
-1. Add an entry to the `sky-data` array in `index.html`: `id`, `catalog` (next `AKV-nn`), `designation`, `kind` (`binary`, `cluster`, `constellation`, or anything else for a single star), `color`, `color2`, `sky` position, `metaphor`, `name`, `line`, `intro` (2–4 plain sentences), `tags`, `url`, `image`, and optionally `sitemap`, `llms` and `repo`.
-2. Run `node tools/build.mjs` (Node 18+, no dependencies) and commit the changed files.
+1. Add an entry to the `sky-data` array in `index.html`: `id`, `catalog` (next `AKV-nn`), `designation`, `kind` (`binary`, `cluster`, `constellation`, or anything else for a single star), `color`, `color2`, `sky` position, `metaphor`, `name`, `line`, `intro` (2–4 plain sentences), `short` (one-line summary used in the FAQ), `tags`, `url`, `image`, and optionally `sitemap`, `llms` and `repo`.
+2. Add the new site to the other sites' "More from the observatory" footers.
+3. Run `node tools/build.mjs` (Node 18+, no dependencies) and commit the changed files.
 
 If the build step is skipped, the page still renders the new entry from the data at runtime, but it will be missing from the raw HTML, JSON-LD, `llms.txt` and sitemaps.
