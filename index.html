@@ -99,7 +99,7 @@ h1 em,.h2 em{font-style:italic;background:linear-gradient(100deg,var(--warm),#ff
 .files{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.6rem}
 .files a{color:var(--muted);text-underline-offset:.3em;text-decoration-color:rgba(255,255,255,.3)}
 footer{position:relative;overflow:hidden;padding:clamp(6rem,16vh,10rem) 0 2rem;background:radial-gradient(120% 100% at 50% 140%,#fbc27e 0%,#ef8f5c 22%,#8f3546 48%,rgba(59,26,69,.6) 70%,transparent 100%)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:1px solid rgba(255,246,240,.25);padding-top:1.2rem;color:rgba(255,246,240,.92);text-shadow:0 1px 8px rgba(36,16,26,.45)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:linear-gradient(rgba(255,246,240,.25),rgba(255,246,240,.25)) var(--pad) 0/calc(100% - 2 * var(--pad)) 1px no-repeat;padding-top:1.2rem;color:rgba(255,246,240,.92);text-shadow:0 1px 8px rgba(36,16,26,.45)}
 .hud{position:fixed;left:var(--pad);bottom:1.1rem;z-index:15;display:flex;align-items:center;gap:.8rem;color:var(--muted);pointer-events:none;transition:opacity .4s;background:rgba(5,6,14,.55);padding:.45rem .8rem .45rem .5rem;border-radius:99px;backdrop-filter:blur(6px)}
 .hud .ret{width:22px;height:22px;border-radius:50%;border:1px solid var(--hc,var(--gold));position:relative;flex:none}
 .hud .ret::before,.hud .ret::after{content:"";position:absolute;background:var(--hc,var(--gold))}
@@ -258,7 +258,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
 
   <section class="sec wrap forming" id="forming" aria-labelledby="forming-title">
     <div class="panel reveal">
-      <p class="mono" style="color:var(--gold);margin:0">Uncharted region</p>
+      <p class="mono" style="color:var(--gold);margin:0 auto">Uncharted region</p>
       <h2 class="h2" id="forming-title">More bodies are <em>still forming.</em></h2>
       <p>The sky is not finished. When the next experiment about the near future is ready to be seen, it will appear here, with its own orbit.</p>
       <nav class="files mono" aria-label="Machine-readable files"><a href="llms.txt">llms.txt</a><a href="sitemap.xml">sitemap.xml</a><a href="robots.txt">robots.txt</a></nav>
