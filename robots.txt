@@ -1,6 +1,6 @@
 # akventurecorp.github.io — root robots.txt
 # Crawlers read robots.txt only at the host root, so this file governs every
-# site under https://akventurecorp.github.io/ (including /grounded2027/ and /oscars/ and /humanoids/).
+# site under https://akventurecorp.github.io/ (including /grounded/, /oscars/ and /humanoids/).
 # Everyone, human or machine, is welcome.
 
 User-agent: *
@@ -42,6 +42,6 @@ Allow: /
 # Sitemap index for the whole host, plus each project site's own sitemap
 Sitemap: https://akventurecorp.github.io/sitemap.xml
 Sitemap: https://akventurecorp.github.io/sitemap-root.xml
-Sitemap: https://akventurecorp.github.io/grounded2027/sitemap.xml
+Sitemap: https://akventurecorp.github.io/grounded/sitemap.xml
 Sitemap: https://akventurecorp.github.io/oscars/sitemap.xml
 Sitemap: https://akventurecorp.github.io/humanoids/sitemap.xml

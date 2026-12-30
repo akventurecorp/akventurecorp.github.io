@@ -18,12 +18,12 @@ akventurecorp.github.io is the home page for a small collection of independent w
 
 ### AKV-01 The Twin Star: Grounded 2027
 
-- URL: https://akventurecorp.github.io/grounded2027/
+- URL: https://akventurecorp.github.io/grounded/
 - Designation: Binary star
 - Image: Two lights in mutual orbit, human and machine, each bending the other's path.
 - Topics: Manifesto, Five resolutions, Interactive constellation
-- Summary for LLMs: https://akventurecorp.github.io/grounded2027/llms.txt
-- Source: https://github.com/akventurecorp/grounded2027
+- Summary for LLMs: https://akventurecorp.github.io/grounded/llms.txt
+- Source: https://github.com/akventurecorp/grounded
 
 Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. It pairs a short manifesto with five resolutions for staying grounded in the age of AI, an introduction to the Oxford Futurists practice and a short FAQ. Visitors can add their own pledge as a light in an interactive constellation, saved only in their browser.
 
@@ -57,7 +57,7 @@ It is an observatory for the near future: the home page of a small, evolving col
 
 ### What sites are in the observatory?
 
-There are 3 sites so far: Grounded 2027 (https://akventurecorp.github.io/grounded2027/), a collective new year's resolution for living alongside artificial intelligence, with a manifesto, five resolutions and a constellation of visitor pledges; The 2027 Race: Oscars 2027 Predictions (https://akventurecorp.github.io/oscars/), an unofficial, fan-made guide to 150 films in the race for the 99th Academy Awards, with speculative, aggregated predictions; Humanoids 2027 (https://akventurecorp.github.io/humanoids/), a cited field guide to 17 real humanoid robots, drawn to scale, with a clearly labelled speculative look at their future. More are still forming.
+There are 3 sites so far: Grounded 2027 (https://akventurecorp.github.io/grounded/), a collective new year's resolution for living alongside artificial intelligence, with a manifesto, five resolutions and a constellation of visitor pledges; The 2027 Race: Oscars 2027 Predictions (https://akventurecorp.github.io/oscars/), an unofficial, fan-made guide to 150 films in the race for the 99th Academy Awards, with speculative, aggregated predictions; Humanoids 2027 (https://akventurecorp.github.io/humanoids/), a cited field guide to 17 real humanoid robots, drawn to scale, with a clearly labelled speculative look at their future. More are still forming.
 
 ### Who is it for?
 

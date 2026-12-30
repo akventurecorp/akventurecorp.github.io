@@ -16,6 +16,10 @@ Crawlers only read `robots.txt` (and look for `llms.txt` and `sitemap.xml`) at t
 | `llms.txt`, `llms-full.txt` | Root index for LLMs, linking to each site's own `llms.txt`, and the full text of the home page. |
 | `og-image.png`, `favicon.svg`, `logo.png` | Social preview image, icon, and the 512×512 publisher logo. |
 
+## Naming
+
+Page titles carry the year ("Grounded 2027", "Humanoids 2027", "Oscars 2027"); URLs and repo names leave it out (`/grounded/`, `/humanoids/`, `/oscars/`). The old `/grounded2027/` address redirects to `/grounded/` from the `grounded2027` repo.
+
 ## Shared publisher identity
 
 Every site in the observatory declares the same publisher in its JSON-LD, so search engines and AI assistants see one family of sites:
@@ -28,7 +32,7 @@ Each site also has a `BreadcrumbList` (Observatory → site) and a footer "More 
 
 ## Sites (bodies in the sky)
 
-- AKV-01 The Twin Star: [Grounded 2027](https://akventurecorp.github.io/grounded2027/), repo [grounded2027](https://github.com/akventurecorp/grounded2027)
+- AKV-01 The Twin Star: [Grounded 2027](https://akventurecorp.github.io/grounded/), repo [grounded](https://github.com/akventurecorp/grounded)
 - AKV-02 The Contender Cluster: [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/), repo [oscars](https://github.com/akventurecorp/oscars)
 - AKV-03 The Mechanical Constellation: [Humanoids 2027](https://akventurecorp.github.io/humanoids/), repo [humanoids](https://github.com/akventurecorp/humanoids)
 

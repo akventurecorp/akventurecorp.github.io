@@ -117,7 +117,7 @@ ${maps.map(m => `  <sitemap>\n    <loc>${m}</loc>\n    <lastmod>${today}</lastmo
 `);
 
 let robots = readFileSync(p('robots.txt'), 'utf8');
-robots = robots.replace(/\(including [^)]*\)/, `(including ${SITES.map(s => s.url.replace(BASE.slice(0, -1), '')).join(' and ')})`)
+robots = robots.replace(/\(including [^)]*\)/, `(including ${SITES.map(s => s.url.replace(BASE.slice(0, -1), '')).reduce((a, x, i, l) => a + (i ? (i === l.length - 1 ? ' and ' : ', ') : '') + x, '')})`)
   .replace(/(# Sitemap index[^\n]*\n)[\s\S]*$/, (_, h) => h + [BASE + 'sitemap.xml', ...maps].map(m => `Sitemap: ${m}`).join('\n') + '\n');
 writeFileSync(p('robots.txt'), robots);
 console.log(`built ${SITES.length} sites: ${SITES.map(s => s.id).join(', ')}`);
