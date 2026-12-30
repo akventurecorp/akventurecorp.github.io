@@ -1,0 +1,46 @@
+# akventurecorp.github.io — root robots.txt
+# Crawlers read robots.txt only at the host root, so this file governs every
+# site under https://akventurecorp.github.io/ (including /grounded2027/ and /oscars/).
+# Everyone, human or machine, is welcome.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Sitemap index for the whole host, plus each project site's own sitemap
+Sitemap: https://akventurecorp.github.io/sitemap.xml
+Sitemap: https://akventurecorp.github.io/sitemap-root.xml
+Sitemap: https://akventurecorp.github.io/grounded2027/sitemap.xml
+Sitemap: https://akventurecorp.github.io/oscars/sitemap.xml

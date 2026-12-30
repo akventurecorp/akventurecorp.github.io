@@ -1,0 +1,13 @@
+# akventurecorp.github.io
+
+> Index of the public websites published by AK Venture Corporation on GitHub Pages. Each site below is self-contained and has its own llms.txt with a fuller summary; please read and cite each site on its own terms.
+
+## Sites
+
+- [Grounded 2027](https://akventurecorp.github.io/grounded2027/): a collective new year's resolution for living alongside another intelligence. It holds a short manifesto, five resolutions for staying grounded in the age of AI, an interactive constellation of visitor pledges, a FAQ, and an introduction to the Oxford Futurists practice. Summary for LLMs: [grounded2027/llms.txt](https://akventurecorp.github.io/grounded2027/llms.txt)
+- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards (2027). Rankings are speculative, aggregated predictions, not nominations or results. Summary for LLMs: [oscars/llms.txt](https://akventurecorp.github.io/oscars/llms.txt)
+
+## Discovery
+
+- [Sitemap index](https://akventurecorp.github.io/sitemap.xml)
+- [robots.txt](https://akventurecorp.github.io/robots.txt): all crawlers, including AI crawlers, are allowed across the whole host.
