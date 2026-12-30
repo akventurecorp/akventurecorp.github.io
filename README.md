@@ -20,7 +20,7 @@ Crawlers only read `robots.txt` (and look for `llms.txt` and `sitemap.xml`) at t
 
 - AKV-01 The Twin Star: [Grounded 2027](https://akventurecorp.github.io/grounded2027/), repo [grounded2027](https://github.com/akventurecorp/grounded2027)
 - AKV-02 The Contender Cluster: [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/), repo [oscars](https://github.com/akventurecorp/oscars)
-- AKV-03 The Mechanical Constellation: [Humanoids 2027](https://akventurecorp.github.io/humanoids2027/), repo [humanoids2027](https://github.com/akventurecorp/humanoids2027)
+- AKV-03 The Mechanical Constellation: [Humanoids 2027](https://akventurecorp.github.io/humanoids/), repo [humanoids](https://github.com/akventurecorp/humanoids)
 
 ## Adding a new sub-site
 
